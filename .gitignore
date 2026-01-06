@@ -1,0 +1,9 @@
+*.class
+target
+.idea
+.settings
+bin
+.DS_Store
+.project
+.classpath
+.DS_Store
