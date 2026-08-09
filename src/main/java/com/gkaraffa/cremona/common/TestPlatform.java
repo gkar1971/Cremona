@@ -13,6 +13,7 @@ public class TestPlatform {
 
 //    Scale scale = scaleHelper.getScale(,"First Diminished");
     Scale scale = scaleHelper.getScale("F#/Gb", "Dorian");
+
     //Chord chord = chordHelper.getChord("C","Major");
 
     System.out.println(scale.getToneCollection().getSpellingString());
