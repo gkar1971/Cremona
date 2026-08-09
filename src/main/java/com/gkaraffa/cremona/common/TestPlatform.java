@@ -1,23 +1,23 @@
 package com.gkaraffa.cremona.common;
 
-import com.gkaraffa.cremona.helper.ChordHelper;
 import com.gkaraffa.cremona.helper.ScaleHelper;
-import com.gkaraffa.cremona.theoretical.chord.Chord;
 import com.gkaraffa.cremona.theoretical.scale.Scale;
 
 public class TestPlatform {
 
   public static void main(String[] args) {
     ScaleHelper scaleHelper = ScaleHelper.getInstance();
-    ChordHelper chordHelper = ChordHelper.getInstance();
+//    ChordHelper chordHelper = ChordHelper.getInstance();
 
-    Scale scale = scaleHelper.getScale("B","First Diminished");
-    Chord chord = chordHelper.getChord("C","Major");
+//    Scale scale = scaleHelper.getScale(,"First Diminished");
+    Scale scale = scaleHelper.getScale("F#/Gb", "Dorian");
+
+    //Chord chord = chordHelper.getChord("C","Major");
 
     System.out.println(scale.getToneCollection().getSpellingString());
 
     // Interval interval = Interval.MAJOR_SIXTH;
-    int halfStep = 2;
+    // int halfStep = 2;
     // ChordFactory chordFactory = new ChordFactory();
     // ScaleFactory scaleFactory = new DiatonicScaleFactory();
 
@@ -26,14 +26,14 @@ public class TestPlatform {
     // Chord transChord = (Chord) chord.transposeUp(halfStep);
     // Chord tdChord = (Chord) chord.transposeDown(halfStep);
 
-    Scale transScale = (Scale) scale.transposeUp(halfStep);
-    Scale tdScale = (Scale) scale.transposeDown(halfStep);
+    //Scale transScale = (Scale) scale.transposeUp(halfStep);
+    //Scale tdScale = (Scale) scale.transposeDown(halfStep);
 
     System.out.println(scale);
-    System.out.println(transScale);
-    System.out.println(tdScale);
+    //System.out.println(transScale);
+    //System.out.println(tdScale);
 
-    System.out.println(chord);
+    //System.out.println(chord);
 
 
     /*
