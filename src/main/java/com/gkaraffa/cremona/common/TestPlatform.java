@@ -1,8 +1,6 @@
 package com.gkaraffa.cremona.common;
 
-import com.gkaraffa.cremona.helper.ChordHelper;
 import com.gkaraffa.cremona.helper.ScaleHelper;
-import com.gkaraffa.cremona.theoretical.chord.Chord;
 import com.gkaraffa.cremona.theoretical.scale.Scale;
 
 public class TestPlatform {
@@ -19,7 +17,7 @@ public class TestPlatform {
     System.out.println(scale.getToneCollection().getSpellingString());
 
     // Interval interval = Interval.MAJOR_SIXTH;
-    int halfStep = 2;
+    // int halfStep = 2;
     // ChordFactory chordFactory = new ChordFactory();
     // ScaleFactory scaleFactory = new DiatonicScaleFactory();
 
