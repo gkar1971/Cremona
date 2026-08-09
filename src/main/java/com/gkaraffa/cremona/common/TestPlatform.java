@@ -9,10 +9,11 @@ public class TestPlatform {
 
   public static void main(String[] args) {
     ScaleHelper scaleHelper = ScaleHelper.getInstance();
-    ChordHelper chordHelper = ChordHelper.getInstance();
+//    ChordHelper chordHelper = ChordHelper.getInstance();
 
-    Scale scale = scaleHelper.getScale("B","First Diminished");
-    Chord chord = chordHelper.getChord("C","Major");
+//    Scale scale = scaleHelper.getScale(,"First Diminished");
+    Scale scale = scaleHelper.getScale("F#/Gb", "Dorian");
+    //Chord chord = chordHelper.getChord("C","Major");
 
     System.out.println(scale.getToneCollection().getSpellingString());
 
@@ -26,14 +27,14 @@ public class TestPlatform {
     // Chord transChord = (Chord) chord.transposeUp(halfStep);
     // Chord tdChord = (Chord) chord.transposeDown(halfStep);
 
-    Scale transScale = (Scale) scale.transposeUp(halfStep);
-    Scale tdScale = (Scale) scale.transposeDown(halfStep);
+    //Scale transScale = (Scale) scale.transposeUp(halfStep);
+    //Scale tdScale = (Scale) scale.transposeDown(halfStep);
 
     System.out.println(scale);
-    System.out.println(transScale);
-    System.out.println(tdScale);
+    //System.out.println(transScale);
+    //System.out.println(tdScale);
 
-    System.out.println(chord);
+    //System.out.println(chord);
 
 
     /*
